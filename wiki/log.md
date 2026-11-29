@@ -44268,3 +44268,7 @@ Core synthesis: restrictions increasingly follow capability formation rather tha
 No settled contradiction was adopted. Threshold-removal and 12-million-TPP claims appear to concern different instruments and remain separated. COINS/OISP status, consultation dates, LP and greenfield exemptions, penalties, grace periods, aggregation, TSMC actions, product classifications, and market forecasts remain episode-scoped because the supplied file is a structured summary rather than primary law, agency text, enforcement records, legal advice, company records, or audited market data. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
 
 Downstream synthesis found no dirty controlled topic and global compaction was not due. Rendered artifacts validate 5,317 sources across 812 overview paragraphs and nine topics. Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-11-30] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.
