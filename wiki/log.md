@@ -44252,3 +44252,7 @@ Ran lint. See lint-report.md for details.
 Added the 科技乱炖 source with explicit separation among firsthand production experience, secondary reporting, and speculation. Updated [[AgentTokenBudgeting]], [[AIShortDrama]], [[ShortDramaEconomics]], [[ShortDramaOverseasExpansion]], and [[HongguoShortDrama]]; no settled contradiction was adopted.
 
 Downstream synthesis found no dirty controlled topic. The max-age gate triggered global compaction; rendered artifacts validate 5,316 sources across 812 overview paragraphs and nine topics.
+
+## [2026-11-30] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.
