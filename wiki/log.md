@@ -44284,3 +44284,7 @@ Core synthesis: successful core compilation is meaningful evidence for the encod
 No settled contradiction was adopted. The 17-million-line artifact and roughly 76,000-line compact version are treated as distinct reported stages or representations. Build resources, warning counts, checker behavior, metaprogramming concerns, human-manuscript gaps, benchmark progress, human-versus-AI contribution, and future educational or social effects remain episode-scoped because the supplied file is a structured summary rather than the repository, build logs, formal statement, audit, completed paper, or community review. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
 
 Downstream synthesis found no dirty controlled topic and global compaction was not due. Rendered artifacts validate 5,318 sources across 812 overview paragraphs and nine topics. Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-11-30] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.
