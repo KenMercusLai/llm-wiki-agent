@@ -44362,3 +44362,7 @@ Core synthesis: software can influence consequential benefit decisions by select
 No settled contradiction was adopted. MIDAS raises the burden of proof but is not evidence that the new SNAP tools share its design or outcomes. State adoption, system performance, vendor design, error-rate rules, testing, worker reliance, appeal safeguards, the reported 40,000 false accusations, and the estimated 1,100 bankruptcy filings remain episode-scoped because the supplied file is a structured podcast summary rather than contracts, system documentation, primary rules, audits, administrative records, court records, or recipient-outcome research. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
 
 Downstream synthesis found no dirty controlled topic and global compaction was not due. The renderer refreshed corpus counts to 5,323 episodes and sources while preserving 812 overview paragraphs across nine topics. Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-11-30] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.
