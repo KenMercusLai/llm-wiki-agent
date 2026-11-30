@@ -44300,3 +44300,7 @@ Core synthesis: traditional party geography remains a baseline rather than a gua
 The earlier Taipei forecast was revised rather than erased: weakly attached voters remained pivotal, but high participation had no fixed beneficiary and late preference movement mattered alongside mobilization. No broader settled contradiction was adopted. Exact former-Ko or former-Huang transfers, candidate effects, faction decline, vote shares, turnout, Beijing procurement consequences, and Taiwan's degree of polarization remain episode-scoped because the supplied file is a structured summary rather than official returns, full polling documentation, panel evidence, or a causal study. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
 
 Downstream synthesis found no dirty controlled topic and global compaction was not due. Rendered artifacts validate 5,319 sources across 812 overview paragraphs and nine topics. Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-11-30] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.
