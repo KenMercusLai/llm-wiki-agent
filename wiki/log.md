@@ -44488,3 +44488,7 @@ Core synthesis: readers can prefer AI-written fiction while separately assigning
 No settled contradiction was adopted. The preference result qualifies a simple human-authorship-premium claim without eliminating origin value, and the proposed processing-ease mechanism, expertise anecdote, and detection advantage remain preliminary or source-scoped. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
 
 Downstream synthesis found no dirty controlled topic and global compaction was not due. The renderer refreshed corpus counts to 5,331 episodes and sources while preserving 812 overview paragraphs across nine topics.
+
+## [2026-12-02] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.
