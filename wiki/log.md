@@ -44438,3 +44438,7 @@ Ran lint. See lint-report.md for details.
 Ingested the structured 硅谷101 episode note on Agent-era database infrastructure. Added Yang Chuanhui, Agent database workload convergence, Agent database branching, and the deterministic Agent transaction boundary; resynthesized OceanBase and the AI database context layer while keeping vendor performance, cost, financing, valuation, and adoption claims source-scoped.
 
 Downstream synthesis found no dirty controlled topic; the max-age gate triggered global compaction. Identity, synthesis-v1 structure, derived synthesis, whitespace, index coverage, log coverage, and publish validation passed for 5,328 sources and 812 overview paragraphs.
+
+## [2026-12-02] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.
