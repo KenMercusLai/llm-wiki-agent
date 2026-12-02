@@ -44504,3 +44504,7 @@ Core synthesis: plausible persona language is not evidence of behavioral fidelit
 No settled contradiction was adopted. The source preserves unresolved tensions between relevant advertising and increased consumption, licensed data access and meaningful secondary consent, and internal client vetting and independently auditable governance. Architecture, clients, safeguards, and the reported campaign lift remain participant-reported.
 
 The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary. Downstream synthesis found no dirty controlled topic and global compaction was not due. The renderer refreshed corpus counts to 5,332 episodes and sources while preserving 812 overview paragraphs across nine topics.
+
+## [2026-12-02] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.
