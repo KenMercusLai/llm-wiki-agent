@@ -44568,3 +44568,7 @@ No settled contradiction was adopted. Savery's model, the word “dodo,” preci
 Downstream synthesis found no dirty controlled topic. Global compaction ran because the age gate was due, and the renderer refreshed corpus counts to 5,336 episodes and sources while preserving 812 overview paragraphs across nine topics.
 
 Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, derived synthesis, and publish validation passed.
+
+## [2026-12-03] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.
