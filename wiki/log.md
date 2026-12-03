@@ -44649,3 +44649,7 @@ No settled contradiction was adopted. Overtone's design and status, McLeod's rol
 Downstream synthesis found no dirty controlled topic and global compaction was not due. The renderer refreshed corpus counts to 5,341 episodes and sources while preserving 812 overview paragraphs across nine topics.
 
 Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed. The corpus-wide link scan still reports 66 pre-existing broken wikilinks outside this ingest's changed pages.
+
+## [2026-12-03] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.
